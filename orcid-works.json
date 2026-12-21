@@ -1,6 +1,6 @@
 {
   "last-modified-date": {
-    "value": 1789412733409
+    "value": 1797544597788
   },
   "group": [
     {
@@ -206,6 +206,195 @@
           "visibility": "public",
           "path": "/0000-0002-3579-9161/work/196722609",
           "display-index": "1"
+        }
+      ]
+    },
+    {
+      "last-modified-date": {
+        "value": 1797544597788
+      },
+      "external-ids": {
+        "external-id": [
+          {
+            "external-id-type": "doi",
+            "external-id-value": "10.1016/j.matpr.2023.02.080",
+            "external-id-normalized": {
+              "value": "10.1016/j.matpr.2023.02.080",
+              "transient": true
+            },
+            "external-id-normalized-error": null,
+            "external-id-url": {
+              "value": "https://doi.org/10.1016/j.matpr.2023.02.080"
+            },
+            "external-id-relationship": "self"
+          },
+          {
+            "external-id-type": "eid",
+            "external-id-value": "2-s2.0-85148347691",
+            "external-id-normalized": {
+              "value": "2-s2.0-85148347691",
+              "transient": true
+            },
+            "external-id-normalized-error": null,
+            "external-id-url": null,
+            "external-id-relationship": "self"
+          }
+        ]
+      },
+      "work-summary": [
+        {
+          "put-code": 128935741,
+          "created-date": {
+            "value": 1676569645302
+          },
+          "last-modified-date": {
+            "value": 1797544597788
+          },
+          "source": {
+            "source-orcid": null,
+            "source-client-id": {
+              "uri": "https://orcid.org/client/0000-0001-9884-1913",
+              "path": "0000-0001-9884-1913",
+              "host": "orcid.org"
+            },
+            "source-name": {
+              "value": "Crossref"
+            },
+            "assertion-origin-orcid": null,
+            "assertion-origin-client-id": null,
+            "assertion-origin-name": null
+          },
+          "title": {
+            "title": {
+              "value": "Fabrication and machinability studies on cupola slag reinforced aluminium metal matrix composites using Taguchi method"
+            },
+            "subtitle": null,
+            "translated-title": null
+          },
+          "external-ids": {
+            "external-id": [
+              {
+                "external-id-type": "doi",
+                "external-id-value": "10.1016/j.matpr.2023.02.080",
+                "external-id-normalized": {
+                  "value": "10.1016/j.matpr.2023.02.080",
+                  "transient": true
+                },
+                "external-id-normalized-error": null,
+                "external-id-url": {
+                  "value": "https://doi.org/10.1016/j.matpr.2023.02.080"
+                },
+                "external-id-relationship": "self"
+              }
+            ]
+          },
+          "url": {
+            "value": "https://doi.org/10.1016/j.matpr.2023.02.080"
+          },
+          "type": "journal-article",
+          "publication-date": {
+            "year": {
+              "value": "2026"
+            },
+            "month": null,
+            "day": null
+          },
+          "journal-title": {
+            "value": "Materials Today: Proceedings"
+          },
+          "visibility": "public",
+          "path": "/0000-0002-3579-9161/work/128935741",
+          "display-index": "0"
+        },
+        {
+          "put-code": 158110525,
+          "created-date": {
+            "value": 1713671077703
+          },
+          "last-modified-date": {
+            "value": 1713671077703
+          },
+          "source": {
+            "source-orcid": null,
+            "source-client-id": {
+              "uri": "https://orcid.org/client/0000-0002-5982-8983",
+              "path": "0000-0002-5982-8983",
+              "host": "orcid.org"
+            },
+            "source-name": {
+              "value": "Scopus - Elsevier"
+            },
+            "assertion-origin-orcid": {
+              "uri": "https://orcid.org/0000-0002-3579-9161",
+              "path": "0000-0002-3579-9161",
+              "host": "orcid.org"
+            },
+            "assertion-origin-client-id": null,
+            "assertion-origin-name": {
+              "value": "Dr. Soumyabrata Chakravarty"
+            }
+          },
+          "title": {
+            "title": {
+              "value": "Fabrication and machinability studies on cupola slag reinforced aluminium metal matrix composites using Taguchi method"
+            },
+            "subtitle": null,
+            "translated-title": null
+          },
+          "external-ids": {
+            "external-id": [
+              {
+                "external-id-type": "doi",
+                "external-id-value": "10.1016/j.matpr.2023.02.080",
+                "external-id-normalized": {
+                  "value": "10.1016/j.matpr.2023.02.080",
+                  "transient": true
+                },
+                "external-id-normalized-error": null,
+                "external-id-url": null,
+                "external-id-relationship": "self"
+              },
+              {
+                "external-id-type": "eid",
+                "external-id-value": "2-s2.0-85148347691",
+                "external-id-normalized": {
+                  "value": "2-s2.0-85148347691",
+                  "transient": true
+                },
+                "external-id-normalized-error": null,
+                "external-id-url": null,
+                "external-id-relationship": "self"
+              },
+              {
+                "external-id-type": "issn",
+                "external-id-value": "22147853",
+                "external-id-normalized": {
+                  "value": "2214-7853",
+                  "transient": true
+                },
+                "external-id-normalized-error": null,
+                "external-id-url": null,
+                "external-id-relationship": "part-of"
+              }
+            ]
+          },
+          "url": {
+            "value": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85148347691&partnerID=MN8TOARS"
+          },
+          "type": "journal-article",
+          "publication-date": {
+            "year": {
+              "value": "2023"
+            },
+            "month": null,
+            "day": null
+          },
+          "journal-title": {
+            "value": "Materials Today: Proceedings"
+          },
+          "visibility": "public",
+          "path": "/0000-0002-3579-9161/work/158110525",
+          "display-index": "0"
         }
       ]
     },
@@ -2433,197 +2622,6 @@
           },
           "visibility": "public",
           "path": "/0000-0002-3579-9161/work/158110528",
-          "display-index": "0"
-        }
-      ]
-    },
-    {
-      "last-modified-date": {
-        "value": 1713671077703
-      },
-      "external-ids": {
-        "external-id": [
-          {
-            "external-id-type": "doi",
-            "external-id-value": "10.1016/j.matpr.2023.02.080",
-            "external-id-normalized": {
-              "value": "10.1016/j.matpr.2023.02.080",
-              "transient": true
-            },
-            "external-id-normalized-error": null,
-            "external-id-url": {
-              "value": "https://doi.org/10.1016/j.matpr.2023.02.080"
-            },
-            "external-id-relationship": "self"
-          },
-          {
-            "external-id-type": "eid",
-            "external-id-value": "2-s2.0-85148347691",
-            "external-id-normalized": {
-              "value": "2-s2.0-85148347691",
-              "transient": true
-            },
-            "external-id-normalized-error": null,
-            "external-id-url": null,
-            "external-id-relationship": "self"
-          }
-        ]
-      },
-      "work-summary": [
-        {
-          "put-code": 128935741,
-          "created-date": {
-            "value": 1676569645302
-          },
-          "last-modified-date": {
-            "value": 1676569645302
-          },
-          "source": {
-            "source-orcid": null,
-            "source-client-id": {
-              "uri": "https://orcid.org/client/0000-0001-9884-1913",
-              "path": "0000-0001-9884-1913",
-              "host": "orcid.org"
-            },
-            "source-name": {
-              "value": "Crossref"
-            },
-            "assertion-origin-orcid": null,
-            "assertion-origin-client-id": null,
-            "assertion-origin-name": null
-          },
-          "title": {
-            "title": {
-              "value": "Fabrication and machinability studies on cupola slag reinforced aluminium metal matrix composites using Taguchi method"
-            },
-            "subtitle": null,
-            "translated-title": null
-          },
-          "external-ids": {
-            "external-id": [
-              {
-                "external-id-type": "doi",
-                "external-id-value": "10.1016/j.matpr.2023.02.080",
-                "external-id-normalized": {
-                  "value": "10.1016/j.matpr.2023.02.080",
-                  "transient": true
-                },
-                "external-id-normalized-error": null,
-                "external-id-url": {
-                  "value": "https://doi.org/10.1016/j.matpr.2023.02.080"
-                },
-                "external-id-relationship": "self"
-              }
-            ]
-          },
-          "url": {
-            "value": "https://doi.org/10.1016/j.matpr.2023.02.080"
-          },
-          "type": "journal-article",
-          "publication-date": {
-            "year": {
-              "value": "2023"
-            },
-            "month": {
-              "value": "02"
-            },
-            "day": null
-          },
-          "journal-title": {
-            "value": "Materials Today: Proceedings"
-          },
-          "visibility": "public",
-          "path": "/0000-0002-3579-9161/work/128935741",
-          "display-index": "0"
-        },
-        {
-          "put-code": 158110525,
-          "created-date": {
-            "value": 1713671077703
-          },
-          "last-modified-date": {
-            "value": 1713671077703
-          },
-          "source": {
-            "source-orcid": null,
-            "source-client-id": {
-              "uri": "https://orcid.org/client/0000-0002-5982-8983",
-              "path": "0000-0002-5982-8983",
-              "host": "orcid.org"
-            },
-            "source-name": {
-              "value": "Scopus - Elsevier"
-            },
-            "assertion-origin-orcid": {
-              "uri": "https://orcid.org/0000-0002-3579-9161",
-              "path": "0000-0002-3579-9161",
-              "host": "orcid.org"
-            },
-            "assertion-origin-client-id": null,
-            "assertion-origin-name": {
-              "value": "Dr. Soumyabrata Chakravarty"
-            }
-          },
-          "title": {
-            "title": {
-              "value": "Fabrication and machinability studies on cupola slag reinforced aluminium metal matrix composites using Taguchi method"
-            },
-            "subtitle": null,
-            "translated-title": null
-          },
-          "external-ids": {
-            "external-id": [
-              {
-                "external-id-type": "doi",
-                "external-id-value": "10.1016/j.matpr.2023.02.080",
-                "external-id-normalized": {
-                  "value": "10.1016/j.matpr.2023.02.080",
-                  "transient": true
-                },
-                "external-id-normalized-error": null,
-                "external-id-url": null,
-                "external-id-relationship": "self"
-              },
-              {
-                "external-id-type": "eid",
-                "external-id-value": "2-s2.0-85148347691",
-                "external-id-normalized": {
-                  "value": "2-s2.0-85148347691",
-                  "transient": true
-                },
-                "external-id-normalized-error": null,
-                "external-id-url": null,
-                "external-id-relationship": "self"
-              },
-              {
-                "external-id-type": "issn",
-                "external-id-value": "22147853",
-                "external-id-normalized": {
-                  "value": "2214-7853",
-                  "transient": true
-                },
-                "external-id-normalized-error": null,
-                "external-id-url": null,
-                "external-id-relationship": "part-of"
-              }
-            ]
-          },
-          "url": {
-            "value": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85148347691&partnerID=MN8TOARS"
-          },
-          "type": "journal-article",
-          "publication-date": {
-            "year": {
-              "value": "2023"
-            },
-            "month": null,
-            "day": null
-          },
-          "journal-title": {
-            "value": "Materials Today: Proceedings"
-          },
-          "visibility": "public",
-          "path": "/0000-0002-3579-9161/work/158110525",
           "display-index": "0"
         }
       ]
